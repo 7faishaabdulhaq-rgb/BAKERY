@@ -109,6 +109,26 @@
     padding: 5.1rem;
   }
 }
+@media (max-width: 397px) {
+    .heading {
+    font-size: 1.5rem;
+  }
+  #spacing {
+font-size: 12px;
+margin-top: 0.3rem;
+  }
+  .background-color {
+    width:250px;
+    height: 100%;
+    margin-left:-2rem;
+    margin-right: 0.5rem;
+    
+  }
+  .dark-color {
+    font-size: 10px;
+  }
+  
+}
 /* responsive menu page */
 @media (max-width:1029px) {
   .card-align {
@@ -156,4 +176,9 @@
 
  } 
  
+}
+@media (max-width: 397px) { 
+    .logo p {
+        margin-top: 0.5rem;
+    }
 }

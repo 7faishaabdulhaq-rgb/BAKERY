@@ -24,7 +24,7 @@
   </head>
   <body>
     <!-- header-->
-    <header id="header">
+    <header id="header"  >
       <div>
         <h2>BAKERY</h2>
         <p class="light-color" id="small">Freshness in Every Bite</p>
@@ -33,17 +33,17 @@
       <label for="menu-toggle" class="hamburger"> ☰</label>
       <nav id="navbar">
         <ul>
-          <a href="      "> <li>Home</li></a>
-          <a href=""> <li>Menu</li> </a>
-          <a href=""> <li>About</li> </a>
-          <a href=""> <li>Gallery</li> </a>
-          <a href=""> <li>Visit Us</li> </a>
+          <a href="#home"> <li>Home</li></a>
+          <a href="#menu"> <li>Menu</li> </a>
+          <a href="#menu"> <li>About</li> </a>
+          <a href="#gallery"> <li>Gallery</li> </a>
+          <a href="#visit"> <li>Visit Us</li> </a>
         </ul>
       </nav>
-      <a href=""> <button class="btn" id="button">Order Now</button> </a>
+      <a href="https://www.whatsapp.com/" target="_blank"> <button class="btn" id="button">Order Now</button> </a>
     </header>
     <!-- Home Page -->
-    <section class="home">
+    <section class="home" id="home" >
       <div class="background-color">
         <p class="dark-color">FRESHLY BAKED WITH LOVE</p>
         <h1 class="heading">Freshly Baked, Just for You!</h1>
@@ -51,11 +51,11 @@
           Enjoy delicious pastries, freshly baked bread and beautiful cakes made
           with love.
         </p>
-        <button class="btn">ORDER NOW</button>
+       <a href="https://www.whatsapp.com/" target="_blank"> <button class="btn">ORDER NOW</button></a>
       </div>
     </section>
     <!-- our menu -->
-    <section>
+    <section id="menu">
       <div class="menu-content">
         <p class="dark-color">OUR SPECIALITIES</p>
         <h2 class="heading">Why Choose Us?</h2>
@@ -106,7 +106,7 @@
         </div>
       </div>
     </section>
-    <section class="visit-section">
+    <section class="visit-section" id="visit">
       <div class="visit">
         <p class="dark-color">COME AND ENJOY</p>
         <h2 class="heading">Visit Us Today</h2>
@@ -118,14 +118,15 @@
           From morning coffee to evening desserts, we have something special for
           everyone.
         </p>
-        <button class="btn">VISIT US TODAY</button>
+       <a href="#footer"><button class="btn">VISIT US TODAY</button></a>
       </div>
       <div class="visit-img">
         <img src="images/cookies.jpg" alt="COOKIES" class="img-1" />
         <img src="images/jar.png" alt="strawberry cake jar" class="img-2" />
       </div>
     </section>
-    <section class="gallery">
+    <!-- gallery section -->
+    <section class="gallery" id="gallery">
       <div class="gallery-content">
         <p class="dark-color">MADE WITH LOVE</p>
         <h2 class="heading">Our Bakery Gallery</h2>
@@ -165,7 +166,7 @@
     </section>
     <!-- website footer -->
     <footer>
-      <div class="footer">
+      <div class="footer" id="footer">
         <div class="logo">
           <h2>BAKERY</h2>
           <p>Freshness in Every Bite. Made with love, served with happiness.</p>
@@ -174,16 +175,16 @@
           <h3>Quick Links</h3>
           <nav>
             <ul>
-              <a href="">
+              <a href="#home">
                 <li>Home</li>
               </a>
-              <a href="">
+              <a href="#menu">
                 <li>About Us</li>
               </a>
-              <a href="">
+              <a href="#menu">
                 <li>Our Menu</li>
               </a>
-              <a href="">
+              <a href="#gallery">
                 <li>Gallery</li>
               </a>
             </ul>
@@ -197,7 +198,7 @@
         </div>
       </div>
       <hr />
-      <p>© 2026 Bakery. All Rights Reserved.</p>
+      <p class="line">© 2026 Bakery. All Rights Reserved.</p>
     </footer>
     <!-- bootstrap javascrip CDN link -->
     <script
