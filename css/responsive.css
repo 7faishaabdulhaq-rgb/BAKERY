@@ -1,0 +1,159 @@
+/* responsive header */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    margin-left: auto;
+  }
+  #navbar > ul {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    background-color: #fbedd1;
+    padding: 20px;
+  }
+  #menu-toggle:checked ~ #navbar > ul {
+    display: flex;
+  }
+  #button {
+    display: none;
+  }
+  #header > div > h2 {
+    margin-left: 3.5rem;
+  }
+  #small {
+    margin-left: 3.2rem;
+  }
+}
+/* responsive home page */
+@media (max-width: 583px) {
+  .heading {
+    font-size: 2.5rem;
+  }
+  .home {
+    padding: 4.6rem;
+  }
+}
+@media (max-width: 535px) {
+  .heading {
+    font-size: 2.3rem;
+  }
+}
+@media (max-width: 507px) {
+  .heading {
+    font-size: 2.1rem;
+  }
+  .dark-color {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 545px) {
+  .heading {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 487px) {
+  .heading {
+    font-size: 1.8rem;
+  }
+  .dark-color {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 460px) {
+  .heading {
+    font-size: 1.6rem;
+  }
+  .dark-color {
+    font-size: 0.7rem;
+    font-weight: 900;
+  }
+}
+@media (max-width: 435px) {
+  .heading {
+    font-size: 1.3rem;
+  }
+  .dark-color {
+    font-size: 0.62rem;
+  }
+}
+@media (max-width: 425px) {
+  .heading {
+    font-size: 1.4rem;
+  }
+  .dark-color {
+    font-size: 0.64rem;
+  }
+}
+@media
+ (max-width: 398px) {
+  .heading {
+    font-size: 1.2rem;
+  }
+  .dark-color {
+    font-size: 0.6rem;
+    font-weight: 900;
+  }
+}
+@media (max-width: 579px) {
+  .home {
+    padding: 4.8rem;
+  }
+}
+@media (max-width: 539px) {
+  .home {
+    padding: 5.1rem;
+  }
+}
+/* responsive menu page */
+@media (max-width:1029px) {
+  .card-align {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+  }
+}
+/* responsive visit section */
+@media (max-width:1029px) {
+  .visit-section {
+    display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+  }
+}
+/* responsive gallery */
+@media (max-width: 1029px) {
+  .gallery-img{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+  } 
+}
+/* responsive reviews section */
+@media (max-width: 655px) {
+  .box-align {
+    display: flex;
+    flex-wrap: wrap ;
+    gap: 20px;
+    justify-content: center;
+  }
+}
+/* responsive footer */
+@media (max-width: 775px) {
+ .footer {
+
+  grid-template-columns: 1fr;
+  gap: 10px;
+  justify-items: flex-start;
+
+ } 
+ 
+}
